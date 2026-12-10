@@ -87,7 +87,7 @@ V0000023,Motor,350,561,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,911,Diterima,2
 V0000261,Motor,355,580,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,935,Diterima,20000
 V0000148,Motor,356,597,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,953,Diterima,20000
 V0000393,Motor,357,127,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,484,Diterima,6000
-V0000279,Motor,358,496,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000279,Motor,358,496,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,854,Diterima,18000
 V0000123,Mobil,362,437,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,799,Diterima,40000
 V0000243,Motor,367,324,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,691,Diterima,12000
 V0000312,Mobil,386,259,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,645,Diterima,25000
@@ -112,41 +112,41 @@ V0000129,Motor,466,243,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,709,Diterima,1
 V0000349,Mobil,471,375,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,846,Diterima,35000
 V0000237,Motor,472,138,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,610,Diterima,6000
 V0000264,Motor,474,310,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,784,Diterima,12000
-V0000005,Motor,476,532,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000390,Motor,477,351,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000266,Motor,478,285,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000313,Motor,478,435,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000368,Motor,478,497,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000091,Motor,481,428,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000155,Motor,481,332,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000381,Motor,483,386,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000005,Motor,476,532,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1008,Diterima,18000
+V0000390,Motor,477,351,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,828,Diterima,12000
+V0000266,Motor,478,285,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,763,Diterima,10000
+V0000313,Motor,478,435,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,913,Diterima,16000
+V0000368,Motor,478,497,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,975,Diterima,18000
+V0000091,Motor,481,428,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,909,Diterima,16000
+V0000155,Motor,481,332,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,813,Diterima,12000
+V0000381,Motor,483,386,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,869,Diterima,14000
 V0000078,Mobil,484,185,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,669,Diterima,20000
 V0000065,Motor,487,300,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,787,Diterima,10000
-V0000395,Motor,487,346,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000229,Motor,492,502,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000335,Motor,493,524,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000395,Motor,487,346,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,833,Diterima,12000
+V0000229,Motor,492,502,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,994,Diterima,18000
+V0000335,Motor,493,524,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1017,Diterima,18000
 V0000302,Mobil,499,482,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,981,Diterima,45000
 V0000157,Motor,501,501,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1002,Diterima,18000
 V0000220,Motor,502,103,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,605,Diterima,4000
-V0000171,Motor,506,298,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000171,Motor,506,298,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,804,Diterima,10000
 V0000200,Mobil,506,219,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,725,Diterima,20000
-V0000125,Mobil,508,288,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000254,Motor,508,136,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000125,Mobil,508,288,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,796,Diterima,25000
+V0000254,Motor,508,136,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,644,Diterima,6000
 V0000075,Motor,511,92,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,603,Diterima,4000
-V0000120,Motor,511,120,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000110,Motor,514,67,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000120,Motor,511,120,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,631,Diterima,4000
+V0000110,Motor,514,67,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,581,Diterima,4000
 V0000337,Motor,520,485,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1005,Diterima,18000
-V0000095,Motor,534,224,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000113,Motor,536,180,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000044,Motor,539,527,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000095,Motor,534,224,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,758,Diterima,8000
+V0000113,Motor,536,180,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,716,Diterima,6000
+V0000044,Motor,539,527,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1066,Diterima,18000
 V0000260,Motor,541,98,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,639,Diterima,4000
-V0000321,Motor,542,361,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000135,Motor,543,54,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000396,Motor,543,68,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000269,Motor,544,160,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000321,Motor,542,361,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,903,Diterima,14000
+V0000135,Motor,543,54,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,597,Diterima,2000
+V0000396,Motor,543,68,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,611,Diterima,4000
+V0000269,Motor,544,160,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,704,Diterima,6000
 V0000273,Motor,557,527,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1084,Diterima,18000
 V0000186,Motor,558,461,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1019,Diterima,16000
-V0000358,Motor,558,183,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000358,Motor,558,183,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,741,Diterima,8000
 V0000173,Motor,562,465,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1027,Diterima,16000
 V0000305,Mobil,565,439,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1004,Diterima,40000
 V0000384,Motor,565,209,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,774,Diterima,8000
@@ -162,13 +162,13 @@ V0000345,Motor,605,317,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,922,Diterima,1
 V0000084,Motor,607,237,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,844,Diterima,8000
 V0000257,Mobil,608,454,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1062,Diterima,40000
 V0000046,Mobil,611,534,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1145,Diterima,45000
-V0000341,Mobil,612,449,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000144,Mobil,615,534,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000341,Mobil,612,449,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1061,Diterima,40000
+V0000144,Mobil,615,534,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1149,Diterima,45000
 V0000210,Motor,617,138,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,755,Diterima,6000
 V0000051,Mobil,629,260,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,889,Diterima,25000
-V0000296,Mobil,636,579,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000296,Mobil,636,579,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1215,Diterima,50000
 V0000086,Motor,642,73,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,715,Diterima,4000
-V0000137,Mobil,642,461,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000137,Mobil,642,461,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1103,Diterima,40000
 V0000096,Motor,643,259,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,902,Diterima,10000
 V0000238,Mobil,646,137,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,783,Diterima,15000
 V0000324,Motor,648,514,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1162,Diterima,18000
@@ -199,26 +199,26 @@ V0000311,Mobil,772,481,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1253,Diterima,
 V0000015,Motor,775,95,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,870,Diterima,4000
 V0000193,Motor,776,350,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1126,Diterima,12000
 V0000195,Mobil,776,299,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1075,Diterima,25000
-V0000256,Mobil,779,476,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000256,Mobil,779,476,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1255,Diterima,40000
 V0000344,Motor,781,600,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1381,Diterima,20000
 V0000303,Motor,785,210,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,995,Diterima,8000
 V0000160,Mobil,786,521,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1307,Diterima,45000
 V0000343,Motor,787,509,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1296,Diterima,18000
-V0000038,Motor,788,405,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000187,Motor,796,359,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000038,Motor,788,405,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1193,Diterima,14000
+V0000187,Motor,796,359,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1155,Diterima,12000
 V0000081,Motor,799,286,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1085,Diterima,10000
 V0000190,Motor,806,592,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1398,Diterima,20000
 V0000364,Motor,808,29,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,837,Diterima,2000
 V0000322,Motor,814,97,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,911,Diterima,4000
 V0000058,Mobil,817,397,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1214,Diterima,35000
-V0000251,Mobil,820,518,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000251,Mobil,820,518,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1338,Diterima,45000
 V0000286,Motor,820,578,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1398,Diterima,20000
 V0000188,Motor,828,184,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1012,Diterima,8000
 V0000228,Motor,832,515,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1347,Diterima,18000
 V0000178,Motor,834,353,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1187,Diterima,12000
 V0000297,Motor,835,110,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,945,Diterima,4000
 V0000145,Motor,836,349,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1185,Diterima,12000
-V0000283,Motor,836,356,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000283,Motor,836,356,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1192,Diterima,12000
 V0000320,Mobil,839,173,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1012,Diterima,15000
 V0000070,Motor,841,493,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1334,Diterima,18000
 V0000301,Mobil,850,509,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1359,Diterima,45000
@@ -226,54 +226,54 @@ V0000179,Motor,851,78,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,929,Diterima,40
 V0000255,Motor,852,246,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1098,Diterima,10000
 V0000184,Mobil,858,566,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1424,Diterima,50000
 V0000180,Motor,860,413,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1273,Diterima,14000
-V0000214,Motor,860,516,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000147,Motor,861,403,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000397,Motor,862,553,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000214,Motor,860,516,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1376,Diterima,18000
+V0000147,Motor,861,403,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1264,Diterima,14000
+V0000397,Motor,862,553,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1415,Diterima,20000
 V0000196,Mobil,863,273,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1136,Diterima,25000
-V0000074,Motor,864,202,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000111,Motor,867,298,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000034,Mobil,877,423,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000074,Motor,864,202,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1066,Diterima,8000
+V0000111,Motor,867,298,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1165,Diterima,10000
+V0000034,Mobil,877,423,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1300,Diterima,40000
 V0000212,Motor,877,394,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1271,Diterima,14000
-V0000275,Motor,884,345,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000275,Motor,884,345,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1229,Diterima,12000
 V0000136,Motor,889,368,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1257,Diterima,14000
-V0000043,Motor,890,176,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000043,Motor,890,176,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1066,Diterima,6000
 V0000216,Mobil,891,195,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1086,Diterima,20000
-V0000140,Motor,893,16,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000274,Motor,896,97,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000140,Motor,893,16,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,909,Diterima,2000
+V0000274,Motor,896,97,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,993,Diterima,4000
 V0000318,Mobil,901,117,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1018,Diterima,10000
 V0000248,Motor,902,363,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1265,Diterima,14000
-V0000353,Motor,902,49,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000340,Motor,904,368,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000152,Motor,905,233,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000280,Motor,905,299,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000353,Motor,902,49,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,951,Diterima,2000
+V0000340,Motor,904,368,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1272,Diterima,14000
+V0000152,Motor,905,233,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1138,Diterima,8000
+V0000280,Motor,905,299,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1204,Diterima,10000
 V0000168,Mobil,906,531,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1437,Diterima,45000
-V0000309,Mobil,914,566,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000309,Mobil,914,566,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1480,Diterima,50000
 V0000008,Motor,919,299,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1218,Diterima,10000
 V0000221,Motor,923,264,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1187,Diterima,10000
 V0000400,Motor,925,530,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1455,Diterima,18000
 V0000236,Motor,929,292,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1221,Diterima,10000
-V0000082,Mobil,931,307,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000385,Mobil,931,108,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000082,Mobil,931,307,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1238,Diterima,30000
+V0000385,Mobil,931,108,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1039,Diterima,10000
 V0000319,Motor,935,30,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,965,Diterima,2000
 V0000342,Motor,935,324,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1259,Diterima,12000
-V0000014,Mobil,940,564,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000014,Mobil,940,564,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1504,Diterima,50000
 V0000128,Motor,942,373,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1315,Diterima,14000
 V0000192,Motor,945,201,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1146,Diterima,8000
 V0000371,Motor,950,324,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1274,Diterima,12000
 V0000166,Motor,951,558,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1509,Diterima,20000
 V0000039,Motor,958,556,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1514,Diterima,20000
 V0000272,Motor,959,326,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1285,Diterima,12000
-V0000197,Mobil,963,34,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000197,Mobil,963,34,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,997,Diterima,5000
 V0000068,Motor,968,431,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1399,Diterima,16000
 V0000314,Motor,968,405,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1373,Diterima,14000
 V0000202,Motor,969,132,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1101,Diterima,6000
-V0000170,Mobil,972,475,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000055,Motor,973,577,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000087,Motor,976,529,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000250,Mobil,978,131,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000079,Motor,985,233,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000359,Motor,986,317,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000240,Motor,991,298,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000170,Mobil,972,475,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1447,Diterima,40000
+V0000055,Motor,973,577,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1550,Diterima,20000
+V0000087,Motor,976,529,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1505,Diterima,18000
+V0000250,Mobil,978,131,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1109,Diterima,15000
+V0000079,Motor,985,233,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1218,Diterima,8000
+V0000359,Motor,986,317,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1303,Diterima,12000
+V0000240,Motor,991,298,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1289,Diterima,10000
 V0000053,Motor,995,85,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1080,Diterima,4000
 V0000378,Motor,1002,432,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1434,Diterima,16000
 V0000230,Motor,1005,473,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1478,Diterima,16000
@@ -287,8 +287,8 @@ V0000089,Motor,1040,97,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1137,Diterima,
 V0000304,Mobil,1040,154,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1194,Diterima,15000
 V0000132,Motor,1043,424,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1467,Diterima,16000
 V0000138,Motor,1047,133,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1180,Diterima,6000
-V0000227,Motor,1058,210,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000059,Motor,1059,477,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000227,Motor,1058,210,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1268,Diterima,8000
+V0000059,Motor,1059,477,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1536,Diterima,16000
 V0000172,Mobil,1067,511,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1578,Diterima,45000
 V0000241,Mobil,1074,304,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1378,Diterima,30000
 V0000056,Motor,1080,448,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1528,Diterima,16000
@@ -297,59 +297,59 @@ V0000234,Motor,1087,367,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1454,Diterima
 V0000054,Mobil,1090,143,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1233,Diterima,15000
 V0000244,Motor,1093,144,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1237,Diterima,6000
 V0000133,Motor,1098,354,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1452,Diterima,12000
-V0000375,Motor,1100,153,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000375,Motor,1100,153,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1253,Diterima,6000
 V0000141,Motor,1102,216,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1318,Diterima,8000
-V0000218,Motor,1102,510,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000218,Motor,1102,510,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1612,Diterima,18000
 V0000033,Mobil,1103,284,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1387,Diterima,25000
 V0000048,Mobil,1104,558,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1662,Diterima,50000
 V0000057,Mobil,1104,220,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1324,Diterima,20000
-V0000077,Motor,1107,30,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000103,Motor,1112,324,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000077,Motor,1107,30,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1137,Diterima,2000
+V0000103,Motor,1112,324,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1436,Diterima,12000
 V0000268,Motor,1115,245,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1360,Diterima,10000
 V0000003,Motor,1116,104,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1220,Diterima,4000
 V0000185,Mobil,1118,240,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1358,Diterima,20000
-V0000149,Motor,1122,15,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000169,Motor,1122,471,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000149,Motor,1122,15,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1137,Diterima,2000
+V0000169,Motor,1122,471,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1593,Diterima,16000
 V0000076,Motor,1127,115,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1242,Diterima,4000
-V0000235,Motor,1127,353,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000114,Mobil,1129,452,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000235,Motor,1127,353,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1480,Diterima,12000
+V0000114,Mobil,1129,452,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1581,Diterima,40000
 V0000040,Motor,1133,26,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1159,Diterima,2000
-V0000105,Motor,1135,321,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000389,Motor,1135,227,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000105,Motor,1135,321,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1456,Diterima,12000
+V0000389,Motor,1135,227,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1362,Diterima,8000
 V0000083,Motor,1138,513,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1651,Diterima,18000
-V0000164,Motor,1141,270,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000164,Motor,1141,270,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1411,Diterima,10000
 V0000363,Mobil,1141,389,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1530,Diterima,35000
 V0000121,Motor,1146,431,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1577,Diterima,16000
-V0000006,Motor,1149,218,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000369,Motor,1149,350,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000253,Motor,1152,326,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000099,Motor,1153,117,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000006,Motor,1149,218,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1367,Diterima,8000
+V0000369,Motor,1149,350,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1499,Diterima,12000
+V0000253,Motor,1152,326,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1478,Diterima,12000
+V0000099,Motor,1153,117,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1270,Diterima,4000
 V0000388,Mobil,1156,225,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1381,Diterima,20000
-V0000211,Mobil,1159,57,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000211,Mobil,1159,57,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1216,Diterima,5000
 V0000333,Motor,1159,199,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1358,Diterima,8000
-V0000347,Motor,1159,65,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000029,Mobil,1161,337,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000052,Motor,1161,95,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000347,Motor,1159,65,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1224,Diterima,4000
+V0000029,Mobil,1161,337,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1498,Diterima,30000
+V0000052,Motor,1161,95,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1256,Diterima,4000
 V0000271,Motor,1165,310,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1475,Diterima,12000
-V0000092,Motor,1166,267,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000092,Motor,1166,267,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1433,Diterima,10000
 V0000222,Mobil,1167,403,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1570,Diterima,35000
-V0000067,Motor,1169,499,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000182,Mobil,1179,404,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000207,Mobil,1179,399,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000067,Motor,1169,499,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1668,Diterima,18000
+V0000182,Mobil,1179,404,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1583,Diterima,35000
+V0000207,Mobil,1179,399,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1578,Diterima,35000
 V0000139,Motor,1180,209,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1389,Diterima,8000
-V0000085,Mobil,1186,570,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000308,Mobil,1187,516,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000085,Mobil,1186,570,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1756,Diterima,50000
+V0000308,Mobil,1187,516,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1703,Diterima,45000
 V0000233,Motor,1191,392,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1583,Diterima,14000
 V0000094,Motor,1195,593,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1788,Diterima,20000
 V0000181,Mobil,1196,35,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1231,Diterima,5000
 V0000281,Motor,1198,461,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1659,Diterima,16000
 V0000061,Motor,1204,582,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1786,Diterima,20000
-V0000317,Motor,1208,354,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000219,Motor,1213,289,Gate 2 - Motor Masuk,-,-,Ditolak,0
-V0000263,Motor,1216,496,Gate 2 - Motor Masuk,-,-,Ditolak,0
+V0000317,Motor,1208,354,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1562,Diterima,12000
+V0000219,Motor,1213,289,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1502,Diterima,10000
+V0000263,Motor,1216,496,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1712,Diterima,18000
 V0000167,Mobil,1219,339,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1558,Diterima,30000
-V0000391,Mobil,1220,17,Gate 1 - Mobil Masuk,-,-,Ditolak,0
-V0000049,Mobil,1226,346,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000391,Mobil,1220,17,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1237,Diterima,5000
+V0000049,Mobil,1226,346,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1572,Diterima,30000
 V0000013,Mobil,1236,285,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1521,Diterima,25000
 V0000151,Mobil,1242,344,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1586,Diterima,30000
 V0000258,Motor,1271,76,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1347,Diterima,4000
@@ -363,7 +363,7 @@ V0000159,Motor,1289,214,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1503,Diterima
 V0000252,Motor,1289,69,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1358,Diterima,4000
 V0000295,Motor,1290,260,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1550,Diterima,10000
 V0000063,Motor,1292,75,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1367,Diterima,4000
-V0000328,Mobil,1297,117,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000328,Mobil,1297,117,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1414,Diterima,10000
 V0000020,Motor,1301,388,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1689,Diterima,14000
 V0000367,Motor,1307,395,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1702,Diterima,14000
 V0000025,Motor,1310,585,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1895,Diterima,20000
@@ -396,6 +396,6 @@ V0000163,Motor,1425,545,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1970,Diterima
 V0000294,Motor,1430,511,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1941,Diterima,18000
 V0000007,Mobil,1436,573,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,2009,Diterima,50000
 V0000126,Motor,1436,125,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1561,Diterima,6000
-V0000226,Mobil,1436,297,Gate 1 - Mobil Masuk,-,-,Ditolak,0
+V0000226,Mobil,1436,297,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1733,Diterima,25000
 V0000022,Motor,1437,88,Gate 2 - Motor Masuk,Gate 4 - Motor Keluar,1525,Diterima,4000
 V0000265,Mobil,1439,479,Gate 1 - Mobil Masuk,Gate 3 - Mobil Keluar,1918,Diterima,40000
