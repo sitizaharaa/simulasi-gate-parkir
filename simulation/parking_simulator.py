@@ -294,6 +294,7 @@ def run_parking_simulation():
         f"{'Datang':<10}"
         f"{'Durasi':<10}"
         f"{'Gate Masuk':<24}"
+        f"{'Gate Keluar':<24}"
         f"{'Status':<12}"
         f"{'Tarif':>12}"
     )
@@ -307,6 +308,7 @@ def run_parking_simulation():
             f"{vehicle['arrival_minute']:<10}"
             f"{vehicle['parking_duration_minutes']:<10}"
             f"{vehicle['entry_gate']:<24}"
+            f"{vehicle['exit_gate']:<24}"
             f"{vehicle['status']:<12}"
             f"Rp{int(vehicle['parking_fee']):>9,}"
         )
